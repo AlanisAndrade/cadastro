@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Recuperar Senha</h2>
+        <p style="font-size: 14px; margin-bottom: 20px; color: #666;">Insira seu e-mail para ver sua senha.</p>
+        
+        <form id="recuperarForm">
+            <div class="stacked-row">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <span class="erro" id="mensagemErro"></span>
+
+            <button type="submit">Mostrar Senha</button>
+        </form>
+
+        <p id="mensagemSucesso" class="sucesso"></p>
+        <a href="login.html" class="forgot-password" style="text-align: center; width: 100%; margin-top: 20px;">Voltar para o Login</a>
+    </div>
+
+    <script>
+        document.getElementById("recuperarForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            let email = document.getElementById("email").value.trim();
+            let mensagemSucesso = document.getElementById("mensagemSucesso");
+            let mensagemErro = document.getElementById("mensagemErro");
+            
+            mensagemSucesso.textContent = "";
+            mensagemErro.textContent = "";
+
+            let usuarioCadastrado = JSON.parse(localStorage.getItem("usuarioCadastrado"));
+
+            if (usuarioCadastrado && email === usuarioCadastrado.email) {
+                mensagemSucesso.innerHTML = "Sua senha é: <strong>" + usuarioCadastrado.senha + "</strong>";
+            } else {
+                mensagemErro.textContent = "E-mail não encontrado!";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fa8bcf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(192, 2, 97, 0.603);
+    width: 300px;
+    text-align: center;
+}
+
+h2 {
+    color: #f507ad;
+    display: inline-block;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.stacked-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+.stacked-row label {
+    text-align: center;
+    font-weight: bold;
+}
+
+.form-row label {
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #cf6d9b;
+    border-radius: 20px;
+    max-width: 200px;
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+.password-container input {
+    width: 100%;
+}
+
+.toggle-password {
+    background: none;
+    border: none;
+    color: #f507ad;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.toggle-password:hover {
+    color: #3d6cc9;
+    text-decoration: underline;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f507ad;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #f11cc3;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #f507ad;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}

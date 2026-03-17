@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Cadastro</h2>
+        <form id="cadastroForm">
+            <div class="stacked-row">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+            </div>
+            <span class="erro" id="erroNome"></span>
+
+            <div class="stacked-row">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <span class="erro" id="erroEmail"></span>
+
+            <div class="stacked-row">
+                <label for="senha">Senha:</label>
+                <div class="password-container">
+                    <input type="password" id="senha" name="senha">
+                </div>
+            </div>
+            <span class="erro" id="erroSenha"></span>
+
+            <div class="stacked-row">
+                <label for="confirmarSenha">Confirmar Senha:</label>
+                <div class="password-container">
+                    <input type="password" id="confirmarSenha" name="confirmarSenha">
+                </div>
+                <button type="button" id="toggleSenhas" class="toggle-password" style="margin-top: 10px;">Mostrar senhas</button>
+            </div>
+            <span class="erro" id="erroConfirmarSenha"></span>
+
+            <button type="submit">Cadastrar</button>
+            <a href="login.html" class="forgot-password">Já tenho uma conta. Ir para o Login</a>
+        </form>
+        <p id="mensagemSucesso" class="sucesso"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

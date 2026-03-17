@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tela Principal</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <div class="container">
+        <h2>Menu Principal</h2>
+        <p>Você está logado no sistema.</p>
+        <button id="logout">Logout</button>   
+    </div>
+
+<script>
+    //Adiciona um evento de clique do mouse ao botão de logout
+    document.getElementById("logout").addEventListener("click", function() {
+        //Remove os dados do usuário cadastrados no localStorage e encerra a sessão
+        localStorage.removeItem("usuarioCadastrado");
+        //Redireciona para a página de login
+        window.location.href = "login.html";
+    });
+</script>
+
+</body>
+</html>
